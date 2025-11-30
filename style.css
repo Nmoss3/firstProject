@@ -1,0 +1,145 @@
+/* this website is sattire and does not store any information */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  color: #ff0000;
+  font-family: Arial, Helvetica, sans-serif;
+  background-image: url("./assets/images/dark-red-aesthetic-47wkw7y6yqabb6lz.webp");
+}
+
+header {
+  padding: 20px 35px;
+  background-color: #000;
+}
+
+header h1 {
+  font-weight: bold;
+  font-size: 36px;
+  color: #ff0000;
+  margin: 0;
+  display: inline;
+}
+
+header a {
+  text-decoration: none;
+  color: #ff0000;
+}
+
+header nav {
+  float: right;
+  margin: 7px 0;
+}
+
+header nav ul li{
+  display: inline;
+}
+
+header nav ul li a {
+  margin: 0 30px;
+  font-weight: lighter;
+  font-size: 22px;
+}
+
+footer {
+  background: #000;
+  width: 100%;
+  padding: 85px 30px;
+}
+
+footer h2 {
+  display: inline;
+  color: #ff0000;
+  font-size: 30px;
+  margin: 0;
+}
+
+footer div {
+  float: right;
+  line-height: 1.5;
+  text-align: right;
+}
+
+footer a {
+  color:#ff0000;
+}
+
+section {
+  padding: 65px;
+}
+
+/* Hero Style Start */
+.hero {
+  background-image: url('./assets/images/240_F_221149003_ZdzIXgipdNG7yYpjiiYEnzq9Km3bAz9Z.jpg');
+  height: 600px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+/* Hero Style End */
+
+.hero-form {
+  border: 3px solid #000;
+  background-color: #ff0000;
+  padding: 20px;
+  width: 500px;
+  color: #000;
+  position: absolute;
+  bottom: 120px;
+  right: 140px;
+}
+
+.hero-form h3 {
+  font-size: 24px;
+  margin: 0;
+}
+
+.hero-form p {
+  margin: 5px 0 15px 0;
+}
+
+.form-input {
+  border: 1px solid #000;
+  display: block;
+  padding: 7px 15px;
+  font-size: 16px;
+  color: #000;
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.hero-form label {
+  margin: 0 5px;
+}
+
+.hero-form button {
+  color:#ff0000;
+  background-color: #000;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+}
+a {
+  border-style: groove;
+  border-color: #ff0000;
+}
+
+h2 {
+  border-style: groove;
+  border-color: #ff0000;
+  background-color: #000;
+
+}
+p {
+  font-family: fantasy;
+  font-size: medium;
+  color: #ffff;
+  background-color: #000;
+  border-style: solid;
+  border-color: #ff0000;
+
+}
